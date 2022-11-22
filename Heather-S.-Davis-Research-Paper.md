@@ -6,3 +6,5 @@ Supervisory Committee:
 Deanna House, Ph.D.
 Tenace Kwaku Setor, Ph.D.
 Kate Cooper, Ph.D.
+
+Download: [20220725DavisFinalThesis.pdf](https://github.com/hsdavisuno/research/files/10071864/20220725DavisFinalThesis.pdf)
